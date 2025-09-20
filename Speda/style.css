@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+  }
+  .navbar {
+    background: #2c2c2c;
+    color: white;
+    padding: 6px 20px;
+  }
+  .nav-left {
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+  }
+  .nav-left .brand {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 20px;
+  }
+  .nav-left a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+  }
+  .container {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  }
+  h2 {
+    margin-bottom: 15px;
+  }
+  .search-box {
+    display: flex;
+    margin-bottom: 15px;
+  }
+  .search-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+  }
+  .search-box .btn-search {
+    padding: 8px 15px;
+    background: #ddd;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+  }
+  .dark-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .dark-table th {
+    background: #333;
+    color: white;
+    padding: 10px;
+  }
+  .dark-table td {
+    background: #444;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+  .dark-table tr:nth-child(even) td {
+    background: #555;
+  }
+  .btn-update {
+    background: #0275d8;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-right: 5px;
+    cursor: pointer;
+  }
+  .btn-update:hover {
+    background: #025aa5;
+  }
+  .btn-delete {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .btn-delete:hover {
+    background: #c9302c;
+  }
+  form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  form input, form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
